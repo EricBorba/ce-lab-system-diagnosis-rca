@@ -1,0 +1,31 @@
+{
+  "metric": "CPUUtilization",
+  "namespace": "AWS/EC2",
+  "dimensions": {
+    "InstanceId": "i-0e4de893b42283cce"
+  },
+  "period_seconds": 300,
+  "statistics": ["Average", "Maximum"],
+  "query_window": "2026-05-26T09:00:00Z to 2026-05-26T12:30:00Z",
+  "datapoints": [
+    { "Timestamp": "2026-05-26T11:00:00+02:00", "Average": 0.4567, "Maximum": 0.5005 },
+    { "Timestamp": "2026-05-26T11:05:00+02:00", "Average": 2.9017, "Maximum": 12.35   },
+    { "Timestamp": "2026-05-26T11:10:00+02:00", "Average": 1.8930, "Maximum": 2.4444  },
+    { "Timestamp": "2026-05-26T11:15:00+02:00", "Average": 1.8369, "Maximum": 3.6332  },
+    { "Timestamp": "2026-05-26T11:20:00+02:00", "Average": 0.8385, "Maximum": 0.8926  },
+    { "Timestamp": "2026-05-26T11:25:00+02:00", "Average": 0.8350, "Maximum": 0.8667  },
+    { "Timestamp": "2026-05-26T11:30:00+02:00", "Average": 0.9567, "Maximum": 1.0417  },
+    { "Timestamp": "2026-05-26T11:35:00+02:00", "Average": 1.1601, "Maximum": 1.4263  },
+    { "Timestamp": "2026-05-26T11:40:00+02:00", "Average": 0.9133, "Maximum": 0.9583  },
+    { "Timestamp": "2026-05-26T11:45:00+02:00", "Average": 1.0433, "Maximum": 1.3417  },
+    { "Timestamp": "2026-05-26T11:50:00+02:00", "Average": 0.8898, "Maximum": 0.9917  },
+    { "Timestamp": "2026-05-26T11:55:00+02:00", "Average": 0.9185, "Maximum": 1.075   },
+    { "Timestamp": "2026-05-26T12:00:00+02:00", "Average": 0.9367, "Maximum": 1.1000  },
+    { "Timestamp": "2026-05-26T12:05:00+02:00", "Average": 0.8583, "Maximum": 0.8750  },
+    { "Timestamp": "2026-05-26T12:10:00+02:00", "Average": 0.8550, "Maximum": 0.8750  },
+    { "Timestamp": "2026-05-26T12:15:00+02:00", "Average": 0.8550, "Maximum": 0.8750  },
+    { "Timestamp": "2026-05-26T12:20:00+02:00", "Average": 0.8750, "Maximum": 0.9000  },
+    { "Timestamp": "2026-05-26T12:25:00+02:00", "Average": 0.8533, "Maximum": 0.8583  }
+  ],
+  "key_finding": "CPU spike at 11:05 UTC+2: max 12.35% (14x normal). Elevated 11:05-11:20. Normalized by 11:25."
+}

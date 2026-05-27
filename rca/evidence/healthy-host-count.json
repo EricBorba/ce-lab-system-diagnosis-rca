@@ -1,0 +1,27 @@
+{
+  "metric": "HealthyHostCount",
+  "namespace": "AWS/ApplicationELB",
+  "dimensions": {
+    "LoadBalancer": "app/web-tier-alb/b61a5b09eafd99bd",
+    "TargetGroup": "targetgroup/web-tier-tg/c62f830dab33fdae"
+  },
+  "period_seconds": 300,
+  "statistics": ["Average", "Minimum"],
+  "query_window": "2026-05-26T09:00:00Z to 2026-05-26T12:30:00Z",
+  "datapoints": [
+    { "Timestamp": "2026-05-26T11:25:00+02:00", "Average": 0.25, "Minimum": 0.0 },
+    { "Timestamp": "2026-05-26T11:30:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T11:35:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T11:40:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T11:45:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T11:50:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T11:55:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T12:00:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T12:05:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T12:10:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T12:15:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T12:20:00+02:00", "Average": 1.0,  "Minimum": 1.0 },
+    { "Timestamp": "2026-05-26T12:25:00+02:00", "Average": 1.0,  "Minimum": 1.0 }
+  ],
+  "key_finding": "HealthyHostCount dropped to 0 minimum at 11:25 UTC+2, recovering to 1 at 11:30 UTC+2"
+}

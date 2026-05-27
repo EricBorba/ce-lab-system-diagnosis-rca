@@ -1,0 +1,27 @@
+{
+  "metric": "RequestCount",
+  "namespace": "AWS/ApplicationELB",
+  "dimensions": {
+    "LoadBalancer": "app/web-tier-alb/b61a5b09eafd99bd"
+  },
+  "period_seconds": 300,
+  "statistics": ["Sum"],
+  "query_window": "2026-05-26T09:00:00Z to 2026-05-26T12:30:00Z",
+  "datapoints": [
+    { "Timestamp": "2026-05-26T11:20:00+02:00", "Sum": 0.0   },
+    { "Timestamp": "2026-05-26T11:25:00+02:00", "Sum": 0.0   },
+    { "Timestamp": "2026-05-26T11:30:00+02:00", "Sum": 120.0 },
+    { "Timestamp": "2026-05-26T11:35:00+02:00", "Sum": 150.0 },
+    { "Timestamp": "2026-05-26T11:40:00+02:00", "Sum": 0.0   },
+    { "Timestamp": "2026-05-26T11:45:00+02:00", "Sum": 60.0  },
+    { "Timestamp": "2026-05-26T11:50:00+02:00", "Sum": 47.0  },
+    { "Timestamp": "2026-05-26T11:55:00+02:00", "Sum": 116.0 },
+    { "Timestamp": "2026-05-26T12:00:00+02:00", "Sum": 100.0 },
+    { "Timestamp": "2026-05-26T12:05:00+02:00", "Sum": 2.0   },
+    { "Timestamp": "2026-05-26T12:10:00+02:00", "Sum": 0.0   },
+    { "Timestamp": "2026-05-26T12:15:00+02:00", "Sum": 0.0   },
+    { "Timestamp": "2026-05-26T12:20:00+02:00", "Sum": 1.0   },
+    { "Timestamp": "2026-05-26T12:25:00+02:00", "Sum": 0.0   }
+  ],
+  "key_finding": "Zero requests served at 11:20 and 11:25. Recovery burst at 11:30 (120 req/5min = 5x normal) as ALB resumed routing."
+}
